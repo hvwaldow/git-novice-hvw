@@ -65,7 +65,7 @@ collaboration among different people.
 
 ## The Code Refinery Motivation
 
-[A more code oriented take](https://coderefinery.github.io/git-intro/motivation/#why-do-we-need-to-keep-track-of-versions)
+[A more code oriented take](https://coderefinery.github.io/git-intro/motivation/\#why-do-we-need-to-keep-track-of-versions)
 
 ## Uses other than software development
 
