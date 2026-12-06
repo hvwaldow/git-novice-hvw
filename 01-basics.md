@@ -117,7 +117,7 @@ collaboration among different people.
 
 **The Staging Area is a special Git feature.**
 
-<img src="fig/staging_area.png width="80%"> 
+![](fig/staging_area.png)
  
 
 Your files can be in three states:
