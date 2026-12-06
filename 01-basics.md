@@ -115,8 +115,10 @@ collaboration among different people.
 
 ### The Trinity
 
-![](fig/staging_area.png)
- The Staging Area is a special Git feature.
+**The Staging Area is a special Git feature.**
+
+<img src="fig/staging_area.png width="80%"> 
+ 
 
 Your files can be in three states:
 
